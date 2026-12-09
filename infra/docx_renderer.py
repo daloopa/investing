@@ -17,7 +17,7 @@ import os
 import re
 import sys
 
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import nsdecls
@@ -299,7 +299,7 @@ def main():
     process_table_subdocs(doc, context)
 
     # Convert markdown links in string values to RichText for proper hyperlinks
-    from docxtpl import RichText
+    from docform import RichText
     for key in list(context.keys()):
         val = context[key]
         if not isinstance(val, str):
